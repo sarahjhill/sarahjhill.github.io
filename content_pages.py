@@ -20,7 +20,7 @@ import html as _html
 import json
 import re
 
-FREE_CHECK_URL = "https://dragonfire-seo-2d0179b090d6.herokuapp.com/free-check/"  # build-pages.py sets this
+FREE_CHECK_URL = "https://dragonfire-seo.onrender.com/free-check/"  # build-pages.py sets this
 BLOG_CSS = '  <link rel="stylesheet" href="{root}assets/css/12-blog.css?v=20261013a">\n'
 AUTHOR = {"@type": "Person", "name": "Sarah J Hill", "url": "https://sarahjhill.com/",
           "sameAs": ["https://github.com/sarahjhill",

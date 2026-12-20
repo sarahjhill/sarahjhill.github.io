@@ -16,8 +16,8 @@ import os
 EMAIL = "sarah@sarahjhill.com"
 # Where every "free score" button goes. For now it opens an email to you.
 # Once Dragonfire is live on Heroku, change this ONE line to your free-check address, e.g.
-# FREE_CHECK_URL = "https://YOUR-APP-NAME.herokuapp.com/free-check/"
-FREE_CHECK_URL = "https://dragonfire-seo-2d0179b090d6.herokuapp.com/free-check/"
+# FREE_CHECK_URL = "https://YOUR-APP-NAME.onrender.com/free-check/"
+FREE_CHECK_URL = "https://dragonfire-seo.onrender.com/free-check/"
 DEMO = "https://sarahjhill.com/project-os/app.html?guest=1"
 PROJECT_OS = "https://sarahjhill.com/project-os/"
 PORTFOLIO = "https://sarahjhill.com/portfolio/"
